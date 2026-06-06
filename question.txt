@@ -1,0 +1,130 @@
+can you give some questions for python programming on lists,dic,sets,operators,and so on..
+
+Here are Python practice questions grouped by topic, starting from beginner level and gradually increasing in difficulty.
+
+Lists
+Create a list of 10 numbers and print the largest and smallest number.
+Remove duplicates from a list without using set().
+Reverse a list without using reverse().
+Find the second largest element in a list.
+Count how many even and odd numbers are in a list.
+Merge two lists and sort them.
+Rotate a list to the right by k positions.
+Find all pairs in a list whose sum equals a target number.
+Flatten a nested list like [[1,2],[3,4],[5]].
+Implement a simple to-do list program using Python lists.
+Dictionaries
+Create a dictionary of student marks and print the topper.
+Count the frequency of each character in a string using a dictionary.
+Merge two dictionaries.
+Sort a dictionary by values.
+Invert a dictionary (swap keys and values).
+Find the key with the maximum value.
+Group words by their first letter.
+Create a phonebook application using dictionaries.
+Count word occurrences in a paragraph.
+Build a mini inventory management system using dictionaries.
+Sets
+Find common elements between two sets.
+Find elements present in one set but not another.
+Remove duplicates from a list using sets.
+Check whether two sets are disjoint.
+Find symmetric difference between two sets.
+Create a program to detect duplicate words in a sentence.
+Find unique vowels in a string using sets.
+Compare performance of list lookup vs set lookup.
+Create a set comprehension for squares from 1–20.
+Find whether two lists contain the same unique elements.
+Operators
+Demonstrate all arithmetic operators with examples.
+Swap two numbers using operators without a temporary variable.
+Check whether a number is even or odd using operators.
+Use bitwise operators to:
+check odd/even
+multiply/divide by 2
+Compare == and is operators with examples.
+Create a calculator using operators.
+Find the largest of three numbers using comparison operators.
+Demonstrate logical operators with user input.
+Build a grading system using conditional operators.
+Write a program using ternary operators.
+Strings
+Reverse a string without slicing.
+Check whether a string is a palindrome.
+Count vowels and consonants.
+Find duplicate characters in a string.
+Capitalize first letter of every word.
+Check if two strings are anagrams.
+Compress a string (aaabbc → a3b2c1).
+Find the first non-repeating character.
+Remove all special characters from a string.
+Create a password strength checker.
+Loops
+Print Fibonacci series up to n.
+Print multiplication tables.
+Find factorial using loops.
+Generate prime numbers between 1 and 100.
+Print patterns:
+pyramid
+diamond
+Floyd’s triangle
+Sum digits of a number.
+Reverse a number.
+Check Armstrong number.
+Guess-the-number game using loops.
+Create a menu-driven calculator.
+Functions
+Write a function to check prime numbers.
+Create a recursive factorial function.
+Write a function for Fibonacci series.
+Create a function that accepts variable-length arguments.
+Use lambda functions for sorting.
+Implement map/filter/reduce examples.
+Create a decorator function.
+Write a memoized Fibonacci function.
+Build a reusable calculator module.
+Create a function to validate email addresses.
+File Handling
+Read a text file and count words.
+Copy contents from one file to another.
+Find longest word in a file.
+Count frequency of each word in a file.
+Append user input to a log file.
+Read CSV data and display formatted output.
+Create a student report card file system.
+Encrypt and decrypt text files.
+Search for a word in a file.
+Merge multiple text files.
+OOP (Object-Oriented Programming)
+Create a Student class with marks and grade calculation.
+Create a BankAccount class with deposit/withdraw methods.
+Demonstrate inheritance with Animal → Dog/Cat.
+Use encapsulation with private variables.
+Demonstrate polymorphism using method overriding.
+Create an employee payroll system.
+Build a library management system.
+Implement operator overloading.
+Create a shopping cart class.
+Build a simple ATM simulation.
+Beginner Mini Projects
+Calculator
+Number guessing game
+To-do list
+Contact book
+Expense tracker
+Quiz application
+Student management system
+Password generator
+Rock-paper-scissors game
+Library management system
+Interview-Level Challenges
+Find missing number in an array.
+Detect cycle in a list.
+Find duplicate numbers efficiently.
+Implement stack using lists.
+Implement queue using collections.
+Check balanced parentheses.
+Find longest substring without repeating characters.
+Solve Two Sum problem.
+Implement binary search.
+Build an LRU cache.
